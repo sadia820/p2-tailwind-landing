@@ -1,0 +1,12 @@
+# Save this file in your project as ".gitignore" (with the dot, no .txt)
+
+# installed packages: never commit these, npm install recreates them
+node_modules/
+
+# logs and system files
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# editor settings
+.vscode/
