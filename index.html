@@ -52,6 +52,60 @@
   <!-- Temporary sections so you can scroll and test the sticky navbar.
        Each one gets replaced in a later branch. -->
   <main class="mx-auto max-w-6xl px-6">
+    <!--
+  feature/hero
+  In index.html, type this INSIDE <main>, ABOVE the "Features (branch 4)" section.
+-->
+
+    <!-- ===== PART 1: commit "feat: add hero text and buttons" ===== -->
+    <!-- 1 column on mobile, 2 columns from md (768px) -->
+    <section id="home" class="grid items-center gap-12 py-16 md:grid-cols-2 md:py-24">
+
+      <!-- Left: text -->
+      <div>
+        <span class="inline-block rounded-full bg-indigo-100 px-3 py-1 text-sm font-semibold text-indigo-700">
+          New: weekly planner 2.0
+        </span>
+
+        <!-- text size grows with screen size: 4xl, then 5xl, then 6xl -->
+        <h1 class="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-5xl lg:text-6xl">
+          Plan your study week <span class="text-indigo-600">in minutes</span>
+        </h1>
+
+        <p class="mt-6 max-w-lg text-lg leading-relaxed text-slate-600">
+          StudyFlow turns your courses, deadlines and free time into a simple weekly plan,
+          so you always know what to study next.
+        </p>
+
+        <!-- buttons stack on phones, sit side by side from sm (640px) -->
+        <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+          <a href="#pricing"
+             class="rounded-lg bg-indigo-600 px-6 py-3 text-center font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-indigo-700 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-indigo-300">
+            Start free
+          </a>
+          <a href="#features"
+             class="rounded-lg border-2 border-slate-300 px-6 py-3 text-center font-semibold text-slate-700 transition hover:border-indigo-600 hover:text-indigo-600">
+            See features
+          </a>
+        </div>
+
+        <p class="mt-6 text-sm text-slate-500">Free for students &middot; No credit card needed</p>
+      </div>
+
+<!-- ===== PART 2: commit "feat: add hero image with glow" ===== -->
+
+      <!-- Right: image with a soft coloured glow behind it -->
+      <div class="relative isolate">
+        <!-- the glow: absolute box, a bit bigger than the image, blurred, placed behind (-z-10) -->
+        <div class="absolute -inset-4 -z-10 rounded-3xl bg-linear-to-tr from-indigo-200 to-pink-200 blur-2xl"></div>
+
+        <img src="https://placehold.co/600x450/6366f1/ffffff?text=StudyFlow+App"
+             alt="StudyFlow weekly planner shown on a laptop screen"
+             class="w-full rounded-2xl shadow-2xl ring-1 ring-slate-900/10">
+      </div>
+
+    </section>
+
     <section id="features" class="flex h-screen items-center justify-center text-3xl font-bold text-slate-300">Features (branch 4)</section>
     <section id="pricing" class="flex h-screen items-center justify-center text-3xl font-bold text-slate-300">Pricing (branch 5)</section>
     <section id="faq" class="flex h-screen items-center justify-center text-3xl font-bold text-slate-300">FAQ (branch 6)</section>
