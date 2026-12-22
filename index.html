@@ -241,7 +241,53 @@
       </div>
     </section>
 
-    <section id="faq" class="flex h-screen items-center justify-center text-3xl font-bold text-slate-300">FAQ (branch 6)</section>
+        <!-- ===== FAQ ===== -->
+    <section id="faq" class="py-20">
+
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="font-semibold uppercase tracking-wider text-indigo-600">FAQ</p>
+        <h2 class="mt-2 text-3xl font-bold text-slate-900 md:text-4xl">Questions students ask</h2>
+      </div>
+
+      <div class="mx-auto mt-12 max-w-3xl space-y-4">
+
+        <!-- details/summary = accordion with no JavaScript.
+             "group" lets the + icon react when THIS details is open (group-open:) -->
+        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900">
+            Is StudyFlow really free?
+            <span class="text-2xl text-indigo-600 transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 text-slate-600">Yes. The Free plan has no time limit. You only pay if you want Pro or Team features.</p>
+        </details>
+
+        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900">
+            Does it work on my phone?
+            <span class="text-2xl text-indigo-600 transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 text-slate-600">Yes. StudyFlow works in any modern browser on phones, tablets and laptops.</p>
+        </details>
+
+        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900">
+            Can I cancel Pro any time?
+            <span class="text-2xl text-indigo-600 transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 text-slate-600">Yes. Cancel with one click and you go back to the Free plan at the end of the month.</p>
+        </details>
+
+        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900">
+            Can I study with my classmates?
+            <span class="text-2xl text-indigo-600 transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 text-slate-600">Yes. The Team plan lets up to 10 students share one study plan.</p>
+        </details>
+
+      </div>
+    </section>
+
   </main>
 
 </body>
