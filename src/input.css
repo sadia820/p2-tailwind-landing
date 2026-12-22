@@ -1,2 +1,27 @@
-/* This ONE line pulls in all of Tailwind (v4) */
 @import "tailwindcss";
+
+/* ===== Our own design tokens (Tailwind v4) =====
+   Every variable here becomes new utility classes:
+   --color-brand-600  ->  bg-brand-600, text-brand-600, border-brand-600 ...
+   --font-display     ->  font-display                                      */
+@theme {
+  --color-brand-50: #eef2ff;
+  --color-brand-100: #e0e7ff;
+  --color-brand-500: #6366f1;
+  --color-brand-600: #4f46e5;
+  --color-brand-700: #4338ca;
+
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ===== Reusable component classes =====
+   @apply = "copy these Tailwind classes into my own class" */
+@layer components {
+  .btn-primary {
+    @apply inline-block rounded-lg bg-brand-600 px-6 py-3 text-center font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-brand-100;
+  }
+
+  .btn-outline {
+    @apply inline-block rounded-lg border-2 border-brand-600 px-6 py-3 text-center font-semibold text-brand-600 transition hover:bg-brand-50 dark:hover:bg-slate-800;
+  }
+}
