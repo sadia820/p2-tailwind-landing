@@ -15,7 +15,10 @@
     --color-indigo-400: oklch(67.3% 0.182 276.935);
     --color-indigo-600: oklch(51.1% 0.262 276.966);
     --color-indigo-700: oklch(45.7% 0.24 277.023);
+    --color-indigo-900: oklch(35.9% 0.144 278.697);
+    --color-indigo-950: oklch(25.7% 0.09 281.288);
     --color-pink-200: oklch(89.9% 0.061 343.231);
+    --color-pink-900: oklch(40.8% 0.153 2.432);
     --color-slate-50: oklch(98.4% 0.003 247.858);
     --color-slate-200: oklch(92.9% 0.013 255.508);
     --color-slate-300: oklch(86.9% 0.022 252.894);
@@ -842,8 +845,25 @@
     }
   }
   @media (prefers-color-scheme: dark) {
+    .dark\:border-slate-600 {
+      border-color: var(--color-slate-600);
+    }
+    .dark\:border-slate-700 {
+      border-color: var(--color-slate-700);
+    }
     .dark\:border-slate-800 {
       border-color: var(--color-slate-800);
+    }
+    .dark\:bg-indigo-900\/50 {
+      background-color: color-mix(in srgb, oklch(35.9% 0.144 278.697) 50%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .dark\:bg-indigo-900\/50 {
+        background-color: color-mix(in oklab, var(--color-indigo-900) 50%, transparent);
+      }
+    }
+    .dark\:bg-slate-800 {
+      background-color: var(--color-slate-800);
     }
     .dark\:bg-slate-900\/90 {
       background-color: color-mix(in srgb, oklch(20.8% 0.042 265.755) 90%, transparent);
@@ -856,8 +876,36 @@
     .dark\:bg-slate-950 {
       background-color: var(--color-slate-950);
     }
+    .dark\:from-indigo-900 {
+      --tw-gradient-from: var(--color-indigo-900);
+      --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+    }
+    .dark\:to-pink-900 {
+      --tw-gradient-to: var(--color-pink-900);
+      --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+    }
+    .dark\:text-indigo-300 {
+      color: var(--color-indigo-300);
+    }
     .dark\:text-slate-200 {
       color: var(--color-slate-200);
+    }
+    .dark\:text-slate-300 {
+      color: var(--color-slate-300);
+    }
+    .dark\:text-slate-400 {
+      color: var(--color-slate-400);
+    }
+    .dark\:text-white {
+      color: var(--color-white);
+    }
+    @media (hover: hover) {
+      .dark\:hover\:bg-indigo-950:hover {
+        background-color: var(--color-indigo-950);
+      }
+      .dark\:hover\:bg-slate-700:hover {
+        background-color: var(--color-slate-700);
+      }
     }
   }
 }
