@@ -106,7 +106,71 @@
 
     </section>
 
-    <section id="features" class="flex h-screen items-center justify-center text-3xl font-bold text-slate-300">Features (branch 4)</section>
+    <!--
+  feature/features-grid
+  In index.html, REPLACE this one placeholder line:
+      <section id="features" class="flex h-screen ...">Features (branch 4)</section>
+  with the section below.
+-->
+
+    <!-- ===== PART 1: commit "feat: add features heading" ===== -->
+    <section id="features" class="py-20">
+
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="font-semibold uppercase tracking-wider text-indigo-600">Features</p>
+        <h2 class="mt-2 text-3xl font-bold text-slate-900 md:text-4xl">Everything you need to study smarter</h2>
+        <p class="mt-4 text-lg text-slate-600">
+          Simple tools that keep your week organised, from the first lecture to the final exam.
+        </p>
+      </div>
+
+<!-- ===== PART 2: commit "feat: add responsive feature grid" ===== -->
+
+      <!-- 1 column on phones, 2 from sm (640px), 3 from lg (1024px) -->
+      <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- "group" on the card lets children react when the CARD is hovered -->
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">📅</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900">Weekly planner</h3>
+          <p class="mt-2 text-slate-600">Put your subjects into a clear week view in seconds.</p>
+        </article>
+
+<!-- ===== PART 3: commit "feat: add remaining feature cards" ===== -->
+
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">⏰</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900">Smart reminders</h3>
+          <p class="mt-2 text-slate-600">Get a nudge before every class, quiz and deadline.</p>
+        </article>
+
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">📊</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900">Progress tracking</h3>
+          <p class="mt-2 text-slate-600">See how many hours you studied each subject this week.</p>
+        </article>
+
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">🎯</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900">Exam countdown</h3>
+          <p class="mt-2 text-slate-600">Know exactly how many days are left until each exam.</p>
+        </article>
+
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">🍅</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900">Focus timer</h3>
+          <p class="mt-2 text-slate-600">25-minute focus sessions with short breaks in between.</p>
+        </article>
+
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">🤝</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900">Study groups</h3>
+          <p class="mt-2 text-slate-600">Share a plan with classmates and study together.</p>
+        </article>
+
+      </div>
+    </section>
+
     <section id="pricing" class="flex h-screen items-center justify-center text-3xl font-bold text-slate-300">Pricing (branch 5)</section>
     <section id="faq" class="flex h-screen items-center justify-center text-3xl font-bold text-slate-300">FAQ (branch 6)</section>
   </main>
