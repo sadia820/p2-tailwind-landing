@@ -5,25 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="StudyFlow: plan your study week in minutes">
   <title>StudyFlow | Plan your study week</title>
-  <!-- the BUILT Tailwind file, not src/input.css -->
   <link rel="stylesheet" href="./css/output.css">
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans">
+<body class="bg-slate-50 font-sans text-slate-800 dark:bg-slate-950 dark:text-slate-200">
 
-  <!-- ===== PART 1: commit "feat: add sticky navbar with desktop links" ===== -->
-  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur">
+  <!-- ===== Navbar ===== -->
+  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-900/90">
     <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
 
       <!-- Logo -->
-      <a href="#" class="text-2xl font-bold text-slate-900">
+      <a href="#" class="text-2xl font-bold text-slate-900 dark:text-white">
         Study<span class="text-indigo-600">Flow</span>
       </a>
 
-      <!-- Desktop links: hidden on mobile, shown as flex from md (768px) up -->
+      <!-- Desktop links: hidden on mobile, flex from md (768px) -->
       <ul class="hidden items-center gap-8 md:flex">
-        <li><a href="#features" class="font-medium text-slate-600 transition-colors hover:text-indigo-600">Features</a></li>
-        <li><a href="#pricing" class="font-medium text-slate-600 transition-colors hover:text-indigo-600">Pricing</a></li>
-        <li><a href="#faq" class="font-medium text-slate-600 transition-colors hover:text-indigo-600">FAQ</a></li>
+        <li><a href="#features" class="font-medium text-slate-600 transition-colors hover:text-indigo-600 dark:text-slate-300">Features</a></li>
+        <li><a href="#pricing" class="font-medium text-slate-600 transition-colors hover:text-indigo-600 dark:text-slate-300">Pricing</a></li>
+        <li><a href="#faq" class="font-medium text-slate-600 transition-colors hover:text-indigo-600 dark:text-slate-300">FAQ</a></li>
       </ul>
 
       <!-- Desktop button -->
@@ -31,17 +30,15 @@
         Get started
       </a>
 
-<!-- ===== PART 2: commit "feat: add mobile menu with details element" ===== -->
-
-      <!-- Mobile menu: only on small screens. <details> opens/closes without JavaScript -->
+      <!-- Mobile menu: details opens/closes without JavaScript -->
       <details class="relative md:hidden">
-        <summary class="cursor-pointer list-none rounded-lg border border-slate-300 px-3 py-2 font-semibold">
+        <summary class="cursor-pointer list-none rounded-lg border border-slate-300 px-3 py-2 font-semibold dark:border-slate-600">
           &#9776; Menu
         </summary>
-        <ul class="absolute right-0 mt-2 w-48 space-y-1 rounded-lg border border-slate-200 bg-white p-2 shadow-lg">
-          <li><a href="#features" class="block rounded px-3 py-2 hover:bg-indigo-50">Features</a></li>
-          <li><a href="#pricing" class="block rounded px-3 py-2 hover:bg-indigo-50">Pricing</a></li>
-          <li><a href="#faq" class="block rounded px-3 py-2 hover:bg-indigo-50">FAQ</a></li>
+        <ul class="absolute right-0 mt-2 w-48 space-y-1 rounded-lg border border-slate-200 bg-white p-2 shadow-lg dark:border-slate-700 dark:bg-slate-800">
+          <li><a href="#features" class="block rounded px-3 py-2 hover:bg-indigo-50 dark:hover:bg-slate-700">Features</a></li>
+          <li><a href="#pricing" class="block rounded px-3 py-2 hover:bg-indigo-50 dark:hover:bg-slate-700">Pricing</a></li>
+          <li><a href="#faq" class="block rounded px-3 py-2 hover:bg-indigo-50 dark:hover:bg-slate-700">FAQ</a></li>
           <li><a href="#pricing" class="block rounded bg-indigo-600 px-3 py-2 text-center font-semibold text-white">Get started</a></li>
         </ul>
       </details>
@@ -49,56 +46,41 @@
     </nav>
   </header>
 
-  <!-- Temporary sections so you can scroll and test the sticky navbar.
-       Each one gets replaced in a later branch. -->
   <main class="mx-auto max-w-6xl px-6">
-    <!--
-  feature/hero
-  In index.html, type this INSIDE <main>, ABOVE the "Features (branch 4)" section.
--->
 
-    <!-- ===== PART 1: commit "feat: add hero text and buttons" ===== -->
-    <!-- 1 column on mobile, 2 columns from md (768px) -->
+    <!-- ===== Hero ===== -->
     <section id="home" class="grid items-center gap-12 py-16 md:grid-cols-2 md:py-24">
 
-      <!-- Left: text -->
       <div>
-        <span class="inline-block rounded-full bg-indigo-100 px-3 py-1 text-sm font-semibold text-indigo-700">
+        <span class="inline-block rounded-full bg-indigo-100 px-3 py-1 text-sm font-semibold text-indigo-700 dark:bg-indigo-900/50 dark:text-indigo-300">
           New: weekly planner 2.0
         </span>
 
-        <!-- text size grows with screen size: 4xl, then 5xl, then 6xl -->
-        <h1 class="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-5xl lg:text-6xl">
+        <h1 class="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-5xl lg:text-6xl dark:text-white">
           Plan your study week <span class="text-indigo-600">in minutes</span>
         </h1>
 
-        <p class="mt-6 max-w-lg text-lg leading-relaxed text-slate-600">
+        <p class="mt-6 max-w-lg text-lg leading-relaxed text-slate-600 dark:text-slate-300">
           StudyFlow turns your courses, deadlines and free time into a simple weekly plan,
           so you always know what to study next.
         </p>
 
-        <!-- buttons stack on phones, sit side by side from sm (640px) -->
         <div class="mt-8 flex flex-col gap-4 sm:flex-row">
           <a href="#pricing"
              class="rounded-lg bg-indigo-600 px-6 py-3 text-center font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-indigo-700 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-indigo-300">
             Start free
           </a>
           <a href="#features"
-             class="rounded-lg border-2 border-slate-300 px-6 py-3 text-center font-semibold text-slate-700 transition hover:border-indigo-600 hover:text-indigo-600">
+             class="rounded-lg border-2 border-slate-300 px-6 py-3 text-center font-semibold text-slate-700 transition hover:border-indigo-600 hover:text-indigo-600 dark:border-slate-600 dark:text-slate-200">
             See features
           </a>
         </div>
 
-        <p class="mt-6 text-sm text-slate-500">Free for students &middot; No credit card needed</p>
+        <p class="mt-6 text-sm text-slate-500 dark:text-slate-400">Free for students &middot; No credit card needed</p>
       </div>
 
-<!-- ===== PART 2: commit "feat: add hero image with glow" ===== -->
-
-      <!-- Right: image with a soft coloured glow behind it -->
       <div class="relative isolate">
-        <!-- the glow: absolute box, a bit bigger than the image, blurred, placed behind (-z-10) -->
-        <div class="absolute -inset-4 -z-10 rounded-3xl bg-linear-to-tr from-indigo-200 to-pink-200 blur-2xl"></div>
-
+        <div class="absolute -inset-4 -z-10 rounded-3xl bg-linear-to-tr from-indigo-200 to-pink-200 blur-2xl dark:from-indigo-900 dark:to-pink-900"></div>
         <img src="https://placehold.co/600x450/6366f1/ffffff?text=StudyFlow+App"
              alt="StudyFlow weekly planner shown on a laptop screen"
              class="w-full rounded-2xl shadow-2xl ring-1 ring-slate-900/10">
@@ -106,111 +88,97 @@
 
     </section>
 
-    <!--
-  feature/features-grid
-  In index.html, REPLACE this one placeholder line:
-      <section id="features" class="flex h-screen ...">Features (branch 4)</section>
-  with the section below.
--->
-
-    <!-- ===== PART 1: commit "feat: add features heading" ===== -->
+    <!-- ===== Features ===== -->
     <section id="features" class="py-20">
 
       <div class="mx-auto max-w-2xl text-center">
         <p class="font-semibold uppercase tracking-wider text-indigo-600">Features</p>
-        <h2 class="mt-2 text-3xl font-bold text-slate-900 md:text-4xl">All the tools you need to succeed</h2>
-        <p class="mt-4 text-lg text-slate-600">
+        <h2 class="mt-2 text-3xl font-bold text-slate-900 md:text-4xl dark:text-white">All the tools you need to succeed</h2>
+        <p class="mt-4 text-lg text-slate-600 dark:text-slate-300">
           Simple tools that keep your week organised, from the first lecture to the final exam.
         </p>
       </div>
 
-<!-- ===== PART 2: commit "feat: add responsive feature grid" ===== -->
-
-      <!-- 1 column on phones, 2 from sm (640px), 3 from lg (1024px) -->
       <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
-        <!-- "group" on the card lets children react when the CARD is hovered -->
-        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
-          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">📅</div>
-          <h3 class="mt-5 text-lg font-semibold text-slate-900">Weekly planner</h3>
-          <p class="mt-2 text-slate-600">Put your subjects into a clear week view in seconds.</p>
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl dark:border-slate-700 dark:bg-slate-800">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200 dark:bg-indigo-900/50">📅</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900 dark:text-white">Weekly planner</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Put your subjects into a clear week view in seconds.</p>
         </article>
 
-<!-- ===== PART 3: commit "feat: add remaining feature cards" ===== -->
-
-        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
-          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">⏰</div>
-          <h3 class="mt-5 text-lg font-semibold text-slate-900">Smart reminders</h3>
-          <p class="mt-2 text-slate-600">Get a nudge before every class, quiz and deadline.</p>
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl dark:border-slate-700 dark:bg-slate-800">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200 dark:bg-indigo-900/50">⏰</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900 dark:text-white">Smart reminders</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Get a nudge before every class, quiz and deadline.</p>
         </article>
 
-        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
-          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">📊</div>
-          <h3 class="mt-5 text-lg font-semibold text-slate-900">Progress tracking</h3>
-          <p class="mt-2 text-slate-600">See how many hours you studied each subject this week.</p>
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl dark:border-slate-700 dark:bg-slate-800">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200 dark:bg-indigo-900/50">📊</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900 dark:text-white">Progress tracking</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">See how many hours you studied each subject this week.</p>
         </article>
 
-        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
-          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">🎯</div>
-          <h3 class="mt-5 text-lg font-semibold text-slate-900">Exam countdown</h3>
-          <p class="mt-2 text-slate-600">Know exactly how many days are left until each exam.</p>
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl dark:border-slate-700 dark:bg-slate-800">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200 dark:bg-indigo-900/50">🎯</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900 dark:text-white">Exam countdown</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Know exactly how many days are left until each exam.</p>
         </article>
 
-        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
-          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">🍅</div>
-          <h3 class="mt-5 text-lg font-semibold text-slate-900">Focus timer</h3>
-          <p class="mt-2 text-slate-600">25-minute focus sessions with short breaks in between.</p>
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl dark:border-slate-700 dark:bg-slate-800">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200 dark:bg-indigo-900/50">🍅</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900 dark:text-white">Focus timer</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">25-minute focus sessions with short breaks in between.</p>
         </article>
 
-        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl">
-          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200">🤝</div>
-          <h3 class="mt-5 text-lg font-semibold text-slate-900">Study groups</h3>
-          <p class="mt-2 text-slate-600">Share a plan with classmates and study together.</p>
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl dark:border-slate-700 dark:bg-slate-800">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition group-hover:scale-110 group-hover:bg-indigo-200 dark:bg-indigo-900/50">🤝</div>
+          <h3 class="mt-5 text-lg font-semibold text-slate-900 dark:text-white">Study groups</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Share a plan with classmates and study together.</p>
         </article>
 
       </div>
     </section>
 
-        <!-- ===== Pricing ===== -->
+    <!-- ===== Pricing ===== -->
     <section id="pricing" class="py-20">
 
       <div class="mx-auto max-w-2xl text-center">
         <p class="font-semibold uppercase tracking-wider text-indigo-600">Pricing</p>
-        <h2 class="mt-2 text-3xl font-bold text-slate-900 md:text-4xl">Simple plans for every student</h2>
-        <p class="mt-4 text-lg text-slate-600">Start free. Upgrade only when you need more.</p>
+        <h2 class="mt-2 text-3xl font-bold text-slate-900 md:text-4xl dark:text-white">Simple plans for every student</h2>
+        <p class="mt-4 text-lg text-slate-600 dark:text-slate-300">Start free. Upgrade only when you need more.</p>
       </div>
 
-      <!-- 1 column on phones, 3 columns from md; items-center lines cards up vertically -->
       <div class="mt-14 grid items-center gap-8 md:grid-cols-3">
 
-        <!-- Free plan -->
-        <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
-          <h3 class="text-lg font-semibold text-slate-900">Free</h3>
+        <!-- Free -->
+        <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm dark:border-slate-700 dark:bg-slate-800">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Free</h3>
           <p class="mt-4">
-            <span class="text-4xl font-extrabold text-slate-900">Rs 0</span>
-            <span class="text-slate-500">/ month</span>
+            <span class="text-4xl font-extrabold text-slate-900 dark:text-white">Rs 0</span>
+            <span class="text-slate-500 dark:text-slate-400">/ month</span>
           </p>
-          <ul class="mt-6 space-y-3 text-slate-600">
+          <ul class="mt-6 space-y-3 text-slate-600 dark:text-slate-300">
             <li>&#10003; Weekly planner</li>
             <li>&#10003; 3 subjects</li>
             <li>&#10003; Basic reminders</li>
           </ul>
-          <a href="#" class="mt-8 block rounded-lg border-2 border-indigo-600 py-3 text-center font-semibold text-indigo-600 transition hover:bg-indigo-50">
+          <a href="#" class="mt-8 block rounded-lg border-2 border-indigo-600 py-3 text-center font-semibold text-indigo-600 transition hover:bg-indigo-50 dark:hover:bg-indigo-950">
             Get started
           </a>
         </article>
 
-        <!-- Pro plan: highlighted with a ring, slightly bigger, and a badge -->
-        <article class="relative rounded-2xl bg-white p-8 shadow-xl ring-2 ring-indigo-600 md:scale-105">
+        <!-- Pro -->
+        <article class="relative rounded-2xl bg-white p-8 shadow-xl ring-2 ring-indigo-600 md:scale-105 dark:bg-slate-800">
           <span class="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-indigo-600 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white">
             Most popular
           </span>
           <h3 class="text-lg font-semibold text-indigo-600">Pro</h3>
           <p class="mt-4">
-            <span class="text-4xl font-extrabold text-slate-900">Rs 399</span>
-            <span class="text-slate-500">/ month</span>
+            <span class="text-4xl font-extrabold text-slate-900 dark:text-white">Rs 399</span>
+            <span class="text-slate-500 dark:text-slate-400">/ month</span>
           </p>
-          <ul class="mt-6 space-y-3 text-slate-600">
+          <ul class="mt-6 space-y-3 text-slate-600 dark:text-slate-300">
             <li>&#10003; Everything in Free</li>
             <li>&#10003; Unlimited subjects</li>
             <li>&#10003; Exam countdown</li>
@@ -221,19 +189,19 @@
           </a>
         </article>
 
-        <!-- Team plan -->
-        <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
-          <h3 class="text-lg font-semibold text-slate-900">Team</h3>
+        <!-- Team -->
+        <article class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm dark:border-slate-700 dark:bg-slate-800">
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Team</h3>
           <p class="mt-4">
-            <span class="text-4xl font-extrabold text-slate-900">Rs 999</span>
-            <span class="text-slate-500">/ month</span>
+            <span class="text-4xl font-extrabold text-slate-900 dark:text-white">Rs 999</span>
+            <span class="text-slate-500 dark:text-slate-400">/ month</span>
           </p>
-          <ul class="mt-6 space-y-3 text-slate-600">
+          <ul class="mt-6 space-y-3 text-slate-600 dark:text-slate-300">
             <li>&#10003; Everything in Pro</li>
             <li>&#10003; Study groups (up to 10)</li>
             <li>&#10003; Shared plans</li>
           </ul>
-          <a href="#" class="mt-8 block rounded-lg border-2 border-indigo-600 py-3 text-center font-semibold text-indigo-600 transition hover:bg-indigo-50">
+          <a href="#" class="mt-8 block rounded-lg border-2 border-indigo-600 py-3 text-center font-semibold text-indigo-600 transition hover:bg-indigo-50 dark:hover:bg-indigo-950">
             Contact us
           </a>
         </article>
@@ -241,59 +209,57 @@
       </div>
     </section>
 
-        <!-- ===== FAQ ===== -->
+    <!-- ===== FAQ ===== -->
     <section id="faq" class="py-20">
 
       <div class="mx-auto max-w-2xl text-center">
         <p class="font-semibold uppercase tracking-wider text-indigo-600">FAQ</p>
-        <h2 class="mt-2 text-3xl font-bold text-slate-900 md:text-4xl">Questions students ask</h2>
+        <h2 class="mt-2 text-3xl font-bold text-slate-900 md:text-4xl dark:text-white">Questions students ask</h2>
       </div>
 
       <div class="mx-auto mt-12 max-w-3xl space-y-4">
 
-        <!-- details/summary = accordion with no JavaScript.
-             "group" lets the + icon react when THIS details is open (group-open:) -->
-        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md">
-          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900">
+        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md dark:border-slate-700 dark:bg-slate-800">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900 dark:text-white">
             Is StudyFlow really free?
             <span class="text-2xl text-indigo-600 transition-transform group-open:rotate-45">+</span>
           </summary>
-          <p class="mt-3 text-slate-600">Yes. The Free plan has no time limit. You only pay if you want Pro or Team features.</p>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">Yes. The Free plan has no time limit. You only pay if you want Pro or Team features.</p>
         </details>
 
-        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md">
-          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900">
+        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md dark:border-slate-700 dark:bg-slate-800">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900 dark:text-white">
             Does it work on my phone?
             <span class="text-2xl text-indigo-600 transition-transform group-open:rotate-45">+</span>
           </summary>
-          <p class="mt-3 text-slate-600">Yes. StudyFlow works in any modern browser on phones, tablets and laptops.</p>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">Yes. StudyFlow works in any modern browser on phones, tablets and laptops.</p>
         </details>
 
-        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md">
-          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900">
+        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md dark:border-slate-700 dark:bg-slate-800">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900 dark:text-white">
             Can I cancel Pro any time?
             <span class="text-2xl text-indigo-600 transition-transform group-open:rotate-45">+</span>
           </summary>
-          <p class="mt-3 text-slate-600">Yes. Cancel with one click and you go back to the Free plan at the end of the month.</p>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">Yes. Cancel with one click and you go back to the Free plan at the end of the month.</p>
         </details>
 
-        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md">
-          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900">
+        <details class="group rounded-xl border border-slate-200 bg-white p-5 open:shadow-md dark:border-slate-700 dark:bg-slate-800">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-slate-900 dark:text-white">
             Can I study with my classmates?
             <span class="text-2xl text-indigo-600 transition-transform group-open:rotate-45">+</span>
           </summary>
-          <p class="mt-3 text-slate-600">Yes. The Team plan lets up to 10 students share one study plan.</p>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">Yes. The Team plan lets up to 10 students share one study plan.</p>
         </details>
 
       </div>
     </section>
 
   </main>
-  <!-- ===== Footer ===== -->
+
+  <!-- ===== Footer (already dark, so no dark: classes needed) ===== -->
   <footer class="mt-20 bg-slate-900 text-slate-300">
     <div class="mx-auto grid max-w-6xl gap-10 px-6 py-14 sm:grid-cols-2 lg:grid-cols-4">
 
-      <!-- Brand -->
       <div class="lg:col-span-2">
         <a href="#" class="text-2xl font-bold text-white">Study<span class="text-indigo-400">Flow</span></a>
         <p class="mt-4 max-w-sm text-slate-400">
@@ -301,7 +267,6 @@
         </p>
       </div>
 
-      <!-- Links column 1 -->
       <div>
         <h3 class="font-semibold text-white">Product</h3>
         <ul class="mt-4 space-y-2">
@@ -311,7 +276,6 @@
         </ul>
       </div>
 
-      <!-- Links column 2 -->
       <div>
         <h3 class="font-semibold text-white">Connect</h3>
         <ul class="mt-4 space-y-2">
